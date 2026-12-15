@@ -1,0 +1,18 @@
+variable,description,coding
+id,Record identifier,Sequential analytical ID
+age,Age in years,18–64
+sex,Respondent sex,1 = man; 2 = woman
+education,Original education code,Survey code 0–9
+education_group,Education category,None or informal; Primary; Secondary; Post-secondary
+residence,Residence,1 = urban; 2 = rural
+region,Province,Original survey province code
+employment,Paid-work status,"Full-time paid; Part-time paid; No paid job, seeking; No paid job, not seeking"
+weight,Survey weight,WITHINWT_HH; household-adjusted
+food,Food shortage (Q7A),0 = never; 1 = once or twice; 2 = several; 3 = many; 4 = always
+water,Clean water shortage (Q7B),Same frequency codes as food
+medical,Healthcare shortage (Q7C),Same frequency codes as food
+fuel,Cooking fuel shortage (Q7D),Same frequency codes as food
+cash,Cash income shortage (Q7E),Same frequency codes; one missing response; excluded from breadth
+piped,Local piped-water system present (EA_SVC_B),0 = no; 1 = yes
+clinic,Local health clinic present (EA_FAC_D),0 = no; 1 = yes
+district_id,Administrative district,Anonymised numeric identifier; not verified survey PSU
